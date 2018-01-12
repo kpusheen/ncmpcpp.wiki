@@ -18,6 +18,7 @@ Which file extensions did you enable linting, and which bears were used?
 | .c    |    GNUIndentBear, CSecurityBear ,ClangComplexityBear
 
 Which file types are not supported?
+
 The files in my repository are supported to my knowledge.
 
 Which file types had errors? ...
