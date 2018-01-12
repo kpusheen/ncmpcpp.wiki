@@ -1,6 +1,6 @@
 # Initial findings
 
-
+https://travis-ci.org/kingpusheen007/ncmpcpp/builds/328287557
 
 http://termbin.com/44uq
 
