@@ -4,7 +4,7 @@
 
 <link to the generated .coafile on https://clbin.com>
 
-Status: Green or Red
+Status: Red
 
 ## File types
 
